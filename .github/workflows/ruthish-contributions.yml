@@ -1,9 +1,9 @@
 name: RUTHISH contribution pattern
 
 on:
-  # 09:00 Asia/Kolkata is 03:30 UTC.
+  # Check repeatedly during each IST calendar day to reduce missed active dates.
   schedule:
-    - cron: "30 3 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
